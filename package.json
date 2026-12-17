@@ -96,6 +96,8 @@
     "websocket-driver": "0.7.5",
     "ws": "8.22.0",
     "chokidar": "4.0.3",
-    "braces": "3.0.3"
+    "braces": "3.0.3",
+    "css-what": "8.1.0",
+    "cross-spawn": "7.1.2"
   }
 }
